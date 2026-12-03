@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Runs the Unity-free economy and text code plus its NUnit tests with plain .NET,
+    so the economy can be tested and balanced without opening Unity:
+      dotnet test tools/EconomyTests
+    The same test files run inside Unity's Test Runner (EditMode).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../NovaCity/Assets/Scripts/Economy/**/*.cs" />
+    <Compile Include="../../NovaCity/Assets/Scripts/Text/**/*.cs" />
+    <Compile Include="../../NovaCity/Assets/Tests/EditMode/**/*.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+  </ItemGroup>
+</Project>

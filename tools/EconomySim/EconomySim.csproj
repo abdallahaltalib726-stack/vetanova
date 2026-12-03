@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Balancing helper: plays many simulated days for each price and cup count and
+    prints the average result. Run with: dotnet run (from tools/EconomySim)
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../NovaCity/Assets/Scripts/Economy/**/*.cs" />
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+</Project>
