@@ -77,26 +77,30 @@ plan suggests (server-authoritative, deterministic).
 | File | What it holds |
 |---|---|
 | `EconomyConfig.cs` | Every tunable number: starting coins (120), setup (50), cost per cup (1), rent (2/day), fair price (3), customer willingness, locations' hourly traffic, weather chances, promote / restock. Plain data so it can be loaded from JSON. |
-| `DayPlan.cs` | The player's plan and `PlanRules` (cost preview, price feeling, affordability). |
-| `DaySimulation.cs` | One trading day, one in-game hour per tick. `GenerateArrivals()` decides who comes; `Serve()` decides each sale when the customer reaches the counter; `Finish()` pays rent, spoils leftovers, updates reputation, writes the review. `RunToEnd()` does it all at once. |
-| `Customer.cs` | A visit and its outcome (bought happy / okay, too pricey, sold out). |
-| `DayResult.cs` | Numbers for the results screen. |
+| `DayPlan.cs` | The player's plan (business, place, price, units, quality, helper) and `PlanRules` (cost preview, price feeling, affordability, customer survey). |
+| `DaySimulation.cs` | One trading day, one in-game hour per tick. `GenerateArrivals()` decides who comes; `Serve()` decides each sale when the customer reaches the counter (competitors, price, stock, capacity); `Finish()` pays rent, wages, storage, repairs, tax, keeps or spoils leftovers, updates reputation and XP, writes the review and runs the weekly bank settlement and zakat check. `RunToEnd()` does it all at once. |
+| `Business.cs` | The 4 MVP businesses' config (juice stand, bakery, toy shop, car wash), upgrades, the player's state per business, and customer types (personas). |
+| `Customer.cs` | A visit and its outcome, and the customer formulas (willingness to pay, limit at a shop). |
+| `Competition.cs` | The three AI competitors (cheap, premium, copycat) and how they set prices. |
+| `Events.cs` | The 10 random events, how often they happen per age band, and their effects. |
+| `AgeBand.cs` | Explorers / Builders / Founders settings and parent controls (gentle mode, conventional bank on/off). |
+| `Progression.cs` | XP, levels and what each level unlocks. |
+| `Bank.cs` | Islamic bank: mudarabah savings, murabaha, ijarah, musharakah, qard hasan, zakat; conventional bank for the Founders comparison; weekly settlement. |
+| `Money.cs` | Whole-coin rounding rules used by every formula. |
+| `DayResult.cs` | Numbers for the results screen (and the weekly settlement). |
 | `DayReview.cs` | Scripted cause-and-effect tips and badges. |
 | `Ledger.cs` | The business account: every coin in or out, by day, hour and category. |
-| `GameState.cs` | What is saved (day, coins via ledger, reputation, badges, history). |
+| `GameState.cs` | What is saved (day, band, XP, coins via ledger, wallet, businesses, events, bank, badges, history). |
 | `SeededRandom.cs` | Deterministic random numbers (same seed, same day on every device). |
 
-Current customer model, deliberately simple:
-passers-by per hour = location traffic × weather × reputation × promotion (±30% noise);
-each is thirsty with the location's chance; each thirsty customer has a price limit
-around 3.7 coins (±80%, lower on School street); price above the limit → walks
-away; no cups → missed sale; otherwise buys (happy if the price is ≤ 85% of their
-limit). Fresh juice spoils at the end of the day. Reputation moves toward the day's
-happy % and nudges tomorrow's traffic.
-
-Not in this prototype yet (from the plan): personal wallet vs business account,
-Islamic bank (mudarabah savings, murabaha), competitors, suppliers, events beyond
-weather, quests, parent account.
+The full rules, with every formula and starting number, are in the Notion page
+"vetanova: Economy simulator rules (v1)" next to the product plan. In short:
+passers-by per hour = location traffic × weather × reputation × promotion × event (±30%);
+each wants what the business sells with the location's need for it; each customer has a
+price limit from their type (bargain, regular, quality, loyal), the shop's quality and
+reputation; they compare the player with any competitor they notice and take the best
+deal. The prototype screens still only show the juice stand; the other businesses, the
+bank and the age bands are ready in the economy code for the next UI steps.
 
 ### Arabic and right-to-left
 

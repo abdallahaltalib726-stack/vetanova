@@ -117,7 +117,7 @@ namespace Vetanova.Game.Screens
             if (index >= r.Review.Count) return "";
             var m = r.Review[index];
             var args = new object[m.Args.Count];
-            for (int i = 0; i < args.Length; i++) args[i] = m.Args[i];
+            for (int i = 0; i < args.Length; i++) args[i] = Localization.Get(m.Args[i]); // names (e.g. competitor.cheap) are keys too
             return Localization.Format(m.Key, args);
         }
 
