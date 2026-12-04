@@ -1,0 +1,3 @@
+# dotnet test harness build output
+tools/**/bin/
+tools/**/obj/

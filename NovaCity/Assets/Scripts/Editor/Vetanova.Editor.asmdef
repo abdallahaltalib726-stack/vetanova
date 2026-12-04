@@ -1,0 +1,18 @@
+{
+    "name": "Vetanova.Editor",
+    "rootNamespace": "Vetanova.EditorTools",
+    "references": [
+        "Vetanova.Game"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
