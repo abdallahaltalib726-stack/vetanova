@@ -77,7 +77,7 @@ namespace Vetanova.Tests
             Assert.AreEqual(config.StartingCoins + r.CashChange, state.Coins);
             Assert.AreEqual(r.CupsSold * r.EndPrice, r.Sales); // price not changed during the day
             Assert.AreEqual(r.CupsMade, r.CupsSold + r.CupsSpoiled);
-            Assert.AreEqual(r.Interested, r.HappyCustomers + r.OkayCustomers + r.TooPriceyCustomers + r.MissedSoldOut);
+            Assert.AreEqual(r.Interested, r.HappyCustomers + r.OkayCustomers + r.TooPriceyCustomers + r.MissedSoldOut + r.TooBusy + r.LostToCompetitor);
         }
 
         [Test]
@@ -87,7 +87,7 @@ namespace Vetanova.Tests
             var state = GameState.CreateNew(config, 9);
             var r = new DaySimulation(config, state, Plan(price: 1, cups: 0)).RunToEnd();
             Assert.AreEqual(0, r.CupsSold);
-            Assert.AreEqual(r.Interested, r.MissedSoldOut + r.TooPriceyCustomers);
+            Assert.AreEqual(r.Interested, r.MissedSoldOut + r.TooPriceyCustomers + r.LostToCompetitor);
         }
 
         [Test]

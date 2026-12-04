@@ -108,3 +108,66 @@ badge.first_sale = First sale!
 badge.first_50 = First 50 coins!
 badge.sold_out = Sold out!
 badge.happy_crowd = Happy crowd (90%)
+
+# Economy rules (step 3): businesses, places, competitors, events, bank
+business.juice = Juice stand
+business.bakery = Bakery
+business.toys = Toy shop
+business.carwash = Car wash
+unit.cup = cups
+unit.bread = loaves
+unit.toy = toys
+unit.wash = washes
+location.market = Market square
+location.market.hint = Busy all day. Rent is higher.
+location.residential = Family homes
+location.residential.hint = Quiet in the day, busy in the evening. Lots of cars.
+
+competitor.cheap = Bargain Basim
+competitor.premium = Fancy Farah
+competitor.copycat = Copycat Kareem
+
+event.heatwave = Heatwave
+event.festival = City festival
+event.supplier = Supplier price rise
+event.viral = Viral review
+event.breakdown = Equipment breakdown
+event.newshop = New shop nearby
+event.powercut = Power cut
+event.sandstorm = Sandstorm
+event.holiday = Holiday weekend
+event.inspection = Health inspection
+
+review.event.heatwave = Heatwave! People wanted cold drinks, but fewer went outside.
+review.event.festival = The city festival brought lots of extra visitors today.
+review.event.supplier = Your supplier raised prices, so each unit cost more today.
+review.event.viral = Someone shared a great review of your shop. Your reputation went up!
+review.event.breakdown = Your equipment broke this morning. You opened late and paid for a repair.
+review.event.newshop = A new shop opened nearby and some people went there instead.
+review.event.powercut = A power cut closed businesses that need electricity from 12:00 to 15:00.
+review.event.sandstorm = A sandstorm kept most people indoors. Tomorrow, cars will be dusty!
+review.event.holiday = Holiday weekend! Families came out to shop, especially for toys.
+review.event.inspection = A health inspector visited. Clean, well-liked shops pass; others pay a fine.
+
+review.competitor = {0} customers went to {1}, who charged {2} coins (you charged {3}). Try a lower price or better quality.
+review.toobusy = {0} customers left because the line was too long. A helper or an upgrade can serve more people.
+review.carried = {0} units were kept for tomorrow. They are still your money, sitting on the shelf.
+review.levelup = Level {0}! You are now a {1}.
+review.bank.savings = Your mudarabah savings earned {0} coins. The bank made {1}% this week and shared the profit with you.
+review.bank.savings_loss = The bank lost {1}% this week, so your savings went down {0} coins. In mudarabah, profit and loss are shared.
+review.bank.paid = You paid {0} coins to the bank this week, on time.
+review.bank.missed = You missed {0} payment(s). Your trust score went down. The price does not grow, but pay soon.
+review.bank.repossessed = The bank took back the leased equipment for your {0} after two missed rents.
+review.bank.partner_profit = Your partner, the bank, received {0} coins as its share of this week's profit.
+review.bank.partner_loss = It was a losing week. Your partner, the bank, covered {0} coins of the loss.
+review.tax = You paid {0} coins of profit tax this week.
+review.zakat = A full year has passed with savings above the nisab. Zakat of {0} coins is due (2.5%).
+
+level.street_stall = Street Stall
+level.young_seller = Young Seller
+level.shopkeeper = Shopkeeper
+level.market_star = Market Star
+level.business_owner = Business Owner
+level.manager = Manager
+level.entrepreneur = Entrepreneur
+level.city_tycoon = City Tycoon

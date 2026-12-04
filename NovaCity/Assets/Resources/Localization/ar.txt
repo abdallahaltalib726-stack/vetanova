@@ -108,3 +108,66 @@ badge.first_sale = أول عملية بيع!
 badge.first_50 = أول 50 عملة!
 badge.sold_out = نفدت الكمية!
 badge.happy_crowd = زبائن سعداء (90%)
+
+# قواعد الاقتصاد (الخطوة 3): الأعمال والأماكن والمنافسون والأحداث والبنك
+business.juice = كشك العصير
+business.bakery = مخبز
+business.toys = متجر ألعاب
+business.carwash = مغسلة سيارات
+unit.cup = أكواب
+unit.bread = أرغفة
+unit.toy = ألعاب
+unit.wash = غسلات
+location.market = ساحة السوق
+location.market.hint = مزدحمة طوال اليوم. الإيجار أعلى.
+location.residential = حي العائلات
+location.residential.hint = هادئ في النهار ومزدحم في المساء. سيارات كثيرة.
+
+competitor.cheap = باسم الرخيص
+competitor.premium = فرح الفاخرة
+competitor.copycat = كريم المقلّد
+
+event.heatwave = موجة حر
+event.festival = مهرجان المدينة
+event.supplier = ارتفاع أسعار المورد
+event.viral = تقييم منتشر
+event.breakdown = عطل في المعدات
+event.newshop = متجر جديد قريب
+event.powercut = انقطاع الكهرباء
+event.sandstorm = عاصفة رملية
+event.holiday = عطلة نهاية الأسبوع
+event.inspection = تفتيش صحي
+
+review.event.heatwave = موجة حر! أراد الناس مشروبات باردة، لكن عددا أقل خرج من البيوت.
+review.event.festival = مهرجان المدينة جلب زوارا كثيرين اليوم.
+review.event.supplier = رفع المورد أسعاره، فصارت كل قطعة أغلى اليوم.
+review.event.viral = شارك أحدهم تقييما رائعا لمتجرك. ارتفعت سمعتك!
+review.event.breakdown = تعطلت معداتك صباحا. فتحت متأخرا ودفعت ثمن الإصلاح.
+review.event.newshop = فتح متجر جديد قريبا وذهب إليه بعض الناس.
+review.event.powercut = انقطاع الكهرباء أغلق الأعمال التي تحتاجها من 12:00 إلى 15:00.
+review.event.sandstorm = عاصفة رملية أبقت معظم الناس في البيوت. غدا ستكون السيارات مغبرة!
+review.event.holiday = عطلة نهاية الأسبوع! خرجت العائلات للتسوق، خاصة لشراء الألعاب.
+review.event.inspection = زار مفتش صحي. المتاجر النظيفة المحبوبة تنجح، والباقي يدفع غرامة.
+
+review.competitor = ذهب {0} زبائن إلى {1} الذي باع بسعر {2} عملات (وسعرك {3}). جرب سعرا أقل أو جودة أفضل.
+review.toobusy = غادر {0} زبائن لأن الطابور كان طويلا. مساعد أو معدات أفضل تخدم ناسا أكثر.
+review.carried = احتفظت بـ {0} قطع للغد. ما زالت مالك، لكنها على الرف.
+review.levelup = المستوى {0}! أصبحت {1}.
+review.bank.savings = ربحت مدخراتك بالمضاربة {0} عملات. حقق البنك {1}% هذا الأسبوع وشاركك الربح.
+review.bank.savings_loss = خسر البنك {1}% هذا الأسبوع، فنقصت مدخراتك {0} عملات. في المضاربة يُقتسم الربح وتقع الخسارة على رأس المال.
+review.bank.paid = دفعت للبنك {0} عملة هذا الأسبوع في الموعد.
+review.bank.missed = فاتتك {0} دفعة. انخفضت درجة الثقة. السعر لا يزيد، لكن ادفع قريبا.
+review.bank.repossessed = استرد البنك المعدات المستأجرة لـ {0} بعد تأخر دفعتي إيجار.
+review.bank.partner_profit = شريكك البنك أخذ {0} عملة حصته من ربح هذا الأسبوع.
+review.bank.partner_loss = كان أسبوعا خاسرا. شريكك البنك تحمّل {0} عملة من الخسارة.
+review.tax = دفعت {0} عملة ضريبة أرباح هذا الأسبوع.
+review.zakat = مرّ عام كامل ومالك فوق النصاب. الزكاة المستحقة {0} عملة (2.5%).
+
+level.street_stall = بسطة الشارع
+level.young_seller = بائع صغير
+level.shopkeeper = صاحب دكان
+level.market_star = نجم السوق
+level.business_owner = صاحب مشروع
+level.manager = مدير
+level.entrepreneur = رائد أعمال
+level.city_tycoon = قطب المدينة

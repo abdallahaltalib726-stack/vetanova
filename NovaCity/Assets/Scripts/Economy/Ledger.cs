@@ -11,6 +11,23 @@ namespace Vetanova.Economy
         Sales,
         Rent,
         Marketing,
+        Wages,
+        Storage,
+        Repairs,
+        Fine,
+        Tax,
+        Upgrade,
+        SavingsDeposit,
+        SavingsWithdrawal,
+        Installment,
+        LeaseRent,
+        PartnerCapital,
+        PartnerShare,
+        Charity,
+        Zakat,
+        FamilyLoan,
+        BankLoan,
+        OwnerPay,
     }
 
     [Serializable]
@@ -27,8 +44,8 @@ namespace Vetanova.Economy
     /// <summary>
     /// The business account. Every coin in or out is written down, so the review
     /// screen (and the AI mentor later) can explain where money went.
-    /// The plan separates the personal wallet from the business account; this
-    /// prototype only has the business account.
+    /// The personal wallet is kept apart in <see cref="GameState.Wallet"/>;
+    /// savings at the bank live in <see cref="BankState"/>.
     /// </summary>
     [Serializable]
     public sealed class Ledger
